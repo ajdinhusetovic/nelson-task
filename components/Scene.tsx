@@ -47,8 +47,8 @@ export default function Scene() {
 
   if (loading)
     return (
-      <div className="h-screen bg-gray-900 text-white flex items-center justify-center font-sans">
-        Učitavanje 3D scene...
+      <div className="h-screen w-screen bg-gray-900 text-white flex items-center justify-center font-sans">
+        Loading 3D Scene
       </div>
     );
 
